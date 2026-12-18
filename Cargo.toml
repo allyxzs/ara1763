@@ -1,0 +1,18 @@
+[package]
+name = "ara1763"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1763 Fencing Bout Notebook - fencing touches, distance and blade actions notebook, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1763"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1763"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
