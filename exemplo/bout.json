@@ -1,0 +1,11 @@
+{
+  "target": 15,
+  "scoreYou": 11,
+  "scoreOpponent": 9,
+  "attacks": 16,
+  "parries": 10,
+  "ripostes": 8,
+  "landedAttacks": 6,
+  "landedParries": 3,
+  "landedRipostes": 2
+}
